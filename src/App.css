@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  font-family: Arial, sans-serif;
+}
+
+.kartica {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 20px;
+  width: 400px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h1 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.input-red {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 1rem;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+button {
+  padding: 12px 20px;
+  background: #64ffda;
+  color: #1a1a2e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.vrijeme-kartica {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.grad-naziv {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.temperatura {
+  font-size: 3rem;
+  color: #64ffda;
+  font-weight: bold;
+}
+
+.opis {
+  color: rgba(255, 255, 255, 0.7);
+  margin-top: 5px;
+  text-transform: capitalize;
+}
+
+.greska {
+  color: #ff6b6b;
+  margin-bottom: 15px;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
